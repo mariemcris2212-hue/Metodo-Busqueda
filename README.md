@@ -5,11 +5,11 @@
 **Asignatura:** Estructuras de Datos
 **Actividad:** Proyecto Integrador en Clase (Cierre de Curso)  
 **Alumnos:** 
--Garcia Lopez Mariem Cristina
+- Garcia Lopez Mariem Cristina
 
--Mejía Mora Brayan
+- Mejía Mora Brayan
 
--Ortiz Morales Diego
+- Ortiz Morales Diego
 
 ---
 
