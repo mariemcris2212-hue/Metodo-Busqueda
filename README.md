@@ -6,7 +6,9 @@
 **Actividad:** Proyecto Integrador en Clase (Cierre de Curso)  
 **Alumnos:** 
 -Garcia Lopez Mariem Cristina
+
 -Mejía Mora Brayan
+
 -Ortiz Morales Diego
 
 ---
